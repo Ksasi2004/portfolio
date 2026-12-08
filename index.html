@@ -1,421 +1,1080 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sasi Kumar A. - Developer Portfolio">
-  <title>Sasi Kumar A. | Developer Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta name="description" content="Sasi Kumar A. — Full Stack Developer specializing in React.js, Python, Django, REST APIs and MySQL.">
+    <meta name="author" content="Sasi Kumar A.">
 
-  <link rel="stylesheet" href="portfolio.css">
+    <title>Sasi Kumar .A | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="portfolio.css">
 </head>
+
 <body>
 
-  <header class="header" id="top">
-    <nav class="nav container">
-      <a class="brand" href="#top">SASI<span>.A</span></a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-        ☰
-      </button>
-
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#journey">Journey</a>
-        <a href="#contact" class="nav-contact">Let's Talk ↗</a>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-
-    <!-- HERO SECTION -->
-    <section class="hero container">
-      <div class="hero-copy">
-        <div class="availability">
-          <span class="pulse"></span>
-          OPEN TO INTERNSHIPS & FULL-TIME ROLES
-        </div>
-
-        <p class="eyebrow">HELLO, I'M</p>
-
-        <h1>Sasi Kumar <span class="gradient-text">A.</span></h1>
-
-        <h2>
-          Building ideas into
-          <span id="typedText">web experiences</span>
-        </h2>
-
-        <p class="hero-description">
-          An EEE graduate moving forward in software development,
-          with a growing foundation in frontend technologies, Python
-          and databases. I enjoy learning by building practical projects.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#projects" class="button button-primary">Explore My Work ↗</a>
-          <a href="#contact" class="button button-ghost">Get In Touch</a>
-        </div>
-
-        <div class="hero-socials">
-          <a href="https://github.com/Ksasi2004" target="_blank">GitHub ↗</a>
-          <a href="mailto:ksasi5751@gmail.com">Email ↗</a>
-        </div>
-      </div>
-
-      <div class="hero-art">
-        <div class="profile-card">
-          <div class="profile-top">
-            <span>DEVELOPER PROFILE</span>
-            <span class="profile-live">● AVAILABLE</span>
-          </div>
-
-          <div class="avatar">
-    <img src="image1.png" alt="Sasi Kumar - Profile Photo">
-</div>
-
-          <h3>Sasi Kumar A.</h3>
-          <p>Full Stack Developer · Learning & Building</p>
-
-          <div class="profile-divider"></div>
-
-          <div class="profile-code">
-            <span>const</span> developer = {<br>
-            &nbsp; curiosity: "alwaysOn",<br>
-            &nbsp; learning: true,<br>
-            &nbsp; focus: "building"<br>
-            };
-          </div>
-
-          <div class="profile-bottom">
-            <span>INDIA</span>
-            <span>✦ 2026</span>
-          </div>
-        </div>
-
-        <div class="floating-tag tag-html">HTML5</div>
-        <div class="floating-tag tag-js">JavaScript</div>
-        <div class="floating-tag tag-python">Python</div>
-      </div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section class="section container" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">01 / ABOUT ME</p>
-        <h2>Curious mind.<br><span class="muted-heading">Practical mindset.</span></h2>
-      </div>
-
-      <div class="about-grid">
-        <div class="about-lead">
-          <p class="large-copy">
-            I believe the best way to learn technology is to
-            <span class="accent-text">build something useful</span> with it.
-          </p>
-
-          <p>
-            After completing my B.E. in Electrical and Electronics Engineering,
-            I chose to move into software development. I'm developing my
-            skills through structured full-stack training, consistent practice
-            and hands-on projects.
-          </p>
-
-          <p>
-            My current focus is strengthening frontend development,
-            Python programming and database concepts while progressing
-            towards React and Django.
-          </p>
-        </div>
-
-        <div class="about-facts">
-          <div class="fact">
-            <span>01</span>
-            <div>
-              <h3>My Background</h3>
-              <p>B.E. Electrical and Electronics Engineering</p>
+    <!-- PAGE LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <span class="loader-logo">SASI<span>.</span>A</span>
+            <div class="loader-line">
+                <span></span>
             </div>
-          </div>
-
-          <div class="fact">
-            <span>02</span>
-            <div>
-              <h3>My Direction</h3>
-              <p>Frontend & Full Stack Development</p>
-            </div>
-          </div>
-
-          <div class="fact">
-            <span>03</span>
-            <div>
-              <h3>My Approach</h3>
-              <p>Learn, practise, build and improve</p>
-            </div>
-          </div>
-
-          <div class="fact">
-            <span>04</span>
-            <div>
-              <h3>My Goal</h3>
-              <p>Contribute to a real development team</p>
-            </div>
-          </div>
+            <p>BUILDING DIGITAL EXPERIENCES</p>
         </div>
-      </div>
-    </section>
+    </div>
 
-    <!-- SKILLS SECTION -->
-    <section class="section section-alt" id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">02 / MY SKILLS</p>
-          <h2>Tools in my <span class="gradient-text">toolbox.</span></h2>
-          <p class="section-intro">
-            A practical foundation that I'm continuously improving.
-          </p>
-        </div>
 
-        <div class="skills-grid">
-          <article class="skill-card">
-            <h3>Frontend Development</h3>
-            <p class="skill-status">Foundation completed · practising</p>
-            <div class="skill-tags">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>DOM</span>
-              <span>Responsive Design</span>
+    <!-- BACKGROUND EFFECTS -->
+    <div class="background-effects">
+        <div class="bg-glow bg-glow-one"></div>
+        <div class="bg-glow bg-glow-two"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+
+    <!-- NAVIGATION -->
+    <header class="header" id="header">
+
+        <nav class="navbar container">
+
+            <a href="#home" class="brand">
+                SASI<span>.</span>A
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#journey" class="nav-link">Journey</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+                <a href="mailto:ksasi5751@gmail.com" class="nav-contact">
+                    Let's Talk <span>↗</span>
+                </a>
+
             </div>
-          </article>
 
-          <article class="skill-card">
-            <h3>Programming</h3>
-            <p class="skill-status">Learning & practising</p>
-            <div class="skill-tags">
-              <span>Python</span>
-              <span>OOP</span>
-              <span>JavaScript</span>
-              <span>Problem Solving</span>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero section" id="home">
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <div class="availability">
+                        <span class="availability-dot"></span>
+                        FULL STACK DEVELOPER INTERN
+                    </div>
+
+                    <p class="hero-intro">HELLO, I'M</p>
+
+                    <h1 class="hero-title">
+                        Sasi Kumar
+                        <span class="hero-last-name">A<span class="accent-dot">.</span></span>
+                    </h1>
+
+                    <div class="hero-role">
+                        <span class="role-prefix">I BUILD</span>
+                        <span id="typedText" class="typed-text">web experiences</span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        A passionate developer focused on creating meaningful
+                        digital experiences through modern frontend design,
+                        reliable backend development and creative problem-solving.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="button button-primary">
+                            Explore My Work <span>↗</span>
+                        </a>
+
+                        <a href="mailto:ksasi5751@gmail.com" class="button button-outline">
+                            Get In Touch
+                        </a>
+
+                    </div>
+
+                    <div class="hero-socials">
+
+                        <a href="https://github.com/Ksasi2004"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub <span>↗</span>
+                        </a>
+
+                        <span class="social-divider"></span>
+
+                        <a href="mailto:ksasi5751@gmail.com">
+                            Email <span>↗</span>
+                        </a>
+
+                        <span class="social-divider"></span>
+
+                        <span>India</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+
+                    <div class="hero-image-frame">
+
+                        <div class="image-top-label">
+                            <span class="small-dot"></span>
+                            DEVELOPER PROFILE
+                        </div>
+
+                        <img src="image1.png"
+                             alt="Portrait of Sasi Kumar A."
+                             class="hero-image">
+
+                        <div class="image-bottom-label">
+                            <span>CREATIVE MIND</span>
+                            <span>●</span>
+                            <span>TECH ENTHUSIAST</span>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card floating-card-top">
+                        <span class="floating-icon">✦</span>
+                        <div>
+                            <strong>Full Stack</strong>
+                            <small>Development</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-card-bottom">
+                        <span class="floating-icon">{ }</span>
+                        <div>
+                            <strong>Code. Create.</strong>
+                            <small>Continuously Improve.</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-number">01 / 06</div>
+
+                </div>
+
             </div>
-          </article>
 
-          <article class="skill-card">
-            <h3>Database</h3>
-            <p class="skill-status">SQL foundation · practising</p>
-            <div class="skill-tags">
-              <span>MySQL</span>
-              <span>CRUD</span>
-              <span>JOINs</span>
-              <span>GROUP BY</span>
-              <span>Foreign Keys</span>
+            <div class="hero-scroll">
+                <span class="scroll-line"></span>
+                SCROLL TO EXPLORE
             </div>
-          </article>
 
-          <article class="skill-card">
-            <h3>Currently Learning</h3>
-            <p class="skill-status learning">In progress</p>
-            <div class="skill-tags">
-              <span>React</span>
-              <span>Django</span>
-              <span>Full Stack Concepts</span>
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-index">01 / ABOUT ME</span>
+
+                    <h2>
+                        More than code.
+                        <span class="gradient-text">A mindset to build.</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        A little about my background, approach and passion for development.
+                    </p>
+
+                </div>
+
+
+                <div class="about-grid">
+
+                    <div class="about-main reveal">
+
+                        <div class="about-label">
+                            <span class="label-line"></span>
+                            WHO I AM
+                        </div>
+
+                        <h3>
+                            Turning ideas into
+                            <span class="gradient-text">functional experiences.</span>
+                        </h3>
+
+                        <p>
+                            Full Stack Developer Intern with hands-on experience
+                            in web application development at Dreamz Global
+                            Solutions Pvt. Ltd. Skilled in React.js, Python,
+                            Django, Django REST Framework and MySQL, with
+                            practical exposure to frontend development,
+                            backend logic, REST API integration and database
+                            operations.
+                        </p>
+
+                        <p>
+                            Eager to apply acquired technical knowledge to
+                            real-world projects, contribute to organizational
+                            goals and continuously grow as a software developer.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+                            Let's build something <span>↗</span>
+                        </a>
+
+                    </div>
+
+
+                    <div class="about-side reveal">
+
+                        <div class="about-stat-card">
+                            <span class="stat-symbol">01</span>
+                            <div>
+                                <h4>Frontend</h4>
+                                <p>Building responsive and interactive interfaces.</p>
+                            </div>
+                        </div>
+
+                        <div class="about-stat-card">
+                            <span class="stat-symbol">02</span>
+                            <div>
+                                <h4>Backend</h4>
+                                <p>Developing application logic and REST APIs.</p>
+                            </div>
+                        </div>
+
+                        <div class="about-stat-card">
+                            <span class="stat-symbol">03</span>
+                            <div>
+                                <h4>Database</h4>
+                                <p>Managing structured data and application workflows.</p>
+                            </div>
+                        </div>
+
+                        <div class="about-quote">
+                            <span class="quote-mark">“</span>
+                            <p>
+                                Every project is an opportunity to learn,
+                                improve and build something meaningful.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
             </div>
-          </article>
 
-          <article class="skill-card">
-            <h3>Developer Tools</h3>
-            <p class="skill-status">Used in projects</p>
-            <div class="skill-tags">
-              <span>VS Code</span>
-              <span>Git</span>
-              <span>GitHub</span>
-              <span>MySQL Workbench</span>
-              <span>GitHub Pages</span>
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section class="skills section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-index">02 / TECH STACK</span>
+
+                    <h2>
+                        Tools I use to
+                        <span class="gradient-text">bring ideas to life.</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Technologies and concepts I have worked with during
+                        my learning and development journey.
+                    </p>
+
+                </div>
+
+
+                <div class="skills-grid">
+
+                    <div class="skill-card reveal">
+
+                        <div class="skill-card-header">
+                            <span class="skill-number">01</span>
+                            <span class="skill-icon">⌘</span>
+                        </div>
+
+                        <h3>Frontend Development</h3>
+
+                        <p>Creating responsive, accessible and interactive user interfaces.</p>
+
+                        <div class="skill-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>React.js</span>
+                            <span>DOM Manipulation</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-card reveal">
+
+                        <div class="skill-card-header">
+                            <span class="skill-number">02</span>
+                            <span class="skill-icon">{ }</span>
+                        </div>
+
+                        <h3>Programming Languages</h3>
+
+                        <p>Writing structured code and solving programming problems.</p>
+
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-card reveal">
+
+                        <div class="skill-card-header">
+                            <span class="skill-number">03</span>
+                            <span class="skill-icon">⚙</span>
+                        </div>
+
+                        <h3>Backend Development</h3>
+
+                        <p>Building server-side functionality and application workflows.</p>
+
+                        <div class="skill-tags">
+                            <span>Django</span>
+                            <span>Django REST Framework</span>
+                            <span>REST APIs</span>
+                            <span>OOP</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-card reveal">
+
+                        <div class="skill-card-header">
+                            <span class="skill-number">04</span>
+                            <span class="skill-icon">▤</span>
+                        </div>
+
+                        <h3>Database Management</h3>
+
+                        <p>Working with relational data and database operations.</p>
+
+                        <div class="skill-tags">
+                            <span>MySQL</span>
+                            <span>SQL</span>
+                            <span>CRUD Operations</span>
+                            <span>JOINs</span>
+                            <span>GROUP BY</span>
+                            <span>Aggregate Functions</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-card skill-card-wide reveal">
+
+                        <div class="skill-card-header">
+                            <span class="skill-number">05</span>
+                            <span class="skill-icon">⌘</span>
+                        </div>
+
+                        <h3>Developer Tools</h3>
+
+                        <p>Tools used for development, database management and version control.</p>
+
+                        <div class="skill-tags">
+                            <span>VS Code</span>
+                            <span>MySQL Workbench</span>
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>GitHub Pages</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
             </div>
-          </article>
+
+        </section>
+
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="experience section" id="experience">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-index">03 / EXPERIENCE</span>
+
+                    <h2>
+                        Learning through
+                        <span class="gradient-text">real-world work.</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Practical exposure to full-stack application development.
+                    </p>
+
+                </div>
+
+
+                <div class="experience-card reveal">
+
+                    <div class="experience-top">
+
+                        <div class="experience-company">
+                            <span class="experience-mark">DG</span>
+                            <div>
+                                <span class="experience-type">PROFESSIONAL EXPERIENCE</span>
+                                <h3>Dreamz Global Solutions Pvt. Ltd.</h3>
+                            </div>
+                        </div>
+
+                        <span class="experience-date">JUL 2026 — DEC 2026</span>
+
+                    </div>
+
+
+                    <div class="experience-body">
+
+                        <div>
+                            <span class="experience-role">Full Stack Developer Intern</span>
+                            <p>
+                                Collaborated with the development team to build
+                                and maintain full-stack web applications using
+                                React.js, Python, Django and MySQL.
+                            </p>
+                        </div>
+
+                        <div class="experience-contributions">
+
+                            <h4>KEY CONTRIBUTIONS</h4>
+
+                            <ul>
+                                <li>Worked on frontend development and user interface implementation.</li>
+                                <li>Gained practical experience in REST API integration.</li>
+                                <li>Worked with database operations and MySQL.</li>
+                                <li>Learned application authentication and CRUD functionality.</li>
+                                <li>Gained exposure to real-world application workflows.</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="experience-tech">
+                        <span>React.js</span>
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>MySQL</span>
+                        <span>REST APIs</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-index">04 / SELECTED WORK</span>
+
+                    <h2>
+                        Projects built with
+                        <span class="gradient-text">purpose.</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        A selection of applications and development work
+                        showcasing my technical skills.
+                    </p>
+
+                </div>
+
+
+                <div class="projects-list">
+
+
+                    <!-- PROJECT 01 -->
+                    <article class="project-card project-featured reveal">
+
+                        <div class="project-visual foundly-visual">
+
+                            <div class="project-visual-top">
+                                <span>PROJECT / 01</span>
+                                <span>FULL STACK APPLICATION</span>
+                            </div>
+
+                            <div class="foundly-art">
+                                <div class="foundly-orbit foundly-orbit-one"></div>
+                                <div class="foundly-orbit foundly-orbit-two"></div>
+                                <div class="foundly-center">
+                                    <span>F</span>
+                                </div>
+                                <span class="foundly-float foundly-float-one">FOUND</span>
+                                <span class="foundly-float foundly-float-two">RECONNECT</span>
+                                <span class="foundly-float foundly-float-three">✦</span>
+                            </div>
+
+                            <span class="project-visual-caption">FIND WHAT MATTERS.</span>
+
+                        </div>
+
+
+                        <div class="project-information">
+
+                            <div class="project-meta">
+                                <span class="project-category">01 — WEB APPLICATION</span>
+                                <span class="project-status">FEATURED PROJECT</span>
+                            </div>
+
+                            <h3>Foundly <span>— Lost and Found Platform</span></h3>
+
+                            <p class="project-description">
+                                A full-stack web application that enables users
+                                to report, search and claim lost and found
+                                belongings through a centralized platform.
+                            </p>
+
+                            <div class="project-details">
+
+                                <h4>WHAT I WORKED ON</h4>
+
+                                <ul>
+                                    <li>Developed the React.js frontend and integrated Django REST APIs.</li>
+                                    <li>Implemented authentication, item reporting, image uploads and search/filter functionality.</li>
+                                    <li>Built claim approval and rejection workflows with ownership permissions.</li>
+                                    <li>Managed application data using MySQL.</li>
+                                </ul>
+
+                            </div>
+
+                            <div class="project-tech">
+                                <span>React.js</span>
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>DRF</span>
+                                <span>MySQL</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>REST APIs</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 02 -->
+                    <article class="project-card reveal">
+
+                        <div class="project-visual docusmart-visual">
+
+                            <div class="project-visual-top">
+                                <span>PROJECT / 02</span>
+                                <span>DOCUMENT MANAGEMENT</span>
+                            </div>
+
+                            <div class="document-art">
+
+                                <div class="document-sheet">
+                                    <div class="document-heading">
+                                        <span>INVOICE</span>
+                                        <span class="document-status">PROCESSED</span>
+                                    </div>
+
+                                    <div class="document-line document-line-long"></div>
+                                    <div class="document-line document-line-medium"></div>
+                                    <div class="document-line document-line-short"></div>
+
+                                    <div class="document-highlight">
+                                        <span>OCR</span>
+                                        <strong>TEXT EXTRACTED</strong>
+                                    </div>
+
+                                    <div class="document-line document-line-long"></div>
+                                    <div class="document-line document-line-medium"></div>
+                                </div>
+
+                                <div class="ocr-scan-line"></div>
+
+                                <span class="document-float">✦ SMART OCR</span>
+
+                            </div>
+
+                            <span class="project-visual-caption">SMARTER DOCUMENT WORKFLOWS.</span>
+
+                        </div>
+
+
+                        <div class="project-information">
+
+                            <div class="project-meta">
+                                <span class="project-category">02 — PYTHON APPLICATION</span>
+                                <span class="project-status">OCR INTEGRATION</span>
+                            </div>
+
+                            <h3>DocuSmart <span>— Smart Document Processing System</span></h3>
+
+                            <p class="project-description">
+                                A smart document management system that uses
+                                OCR technology to extract invoice details,
+                                organize documents and simplify invoice tracking.
+                            </p>
+
+                            <div class="project-details">
+
+                                <h4>WHAT I WORKED ON</h4>
+
+                                <ul>
+                                    <li>Developed the user interface and integrated Python with MySQL for document management.</li>
+                                    <li>Implemented Tesseract OCR to extract text from uploaded invoices.</li>
+                                    <li>Built document search and status-tracking functionality.</li>
+                                    <li>Created dashboard features for document overview and tracking.</li>
+                                </ul>
+
+                            </div>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Python</span>
+                                <span>MySQL</span>
+                                <span>Tesseract OCR</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 03 -->
+                    <article class="project-card reveal">
+
+                        <div class="project-visual trendcart-visual">
+
+                            <div class="project-visual-top">
+                                <span>PROJECT / 03</span>
+                                <span>ECOMMERCE WEBSITE</span>
+                            </div>
+
+                            <div class="trendcart-art">
+
+                                <div class="trendcart-window">
+
+                                    <div class="trendcart-window-bar">
+                                        <span></span><span></span><span></span>
+                                        <strong>TREND<span>CART</span></strong>
+                                    </div>
+
+                                    <div class="trendcart-window-content">
+                                        <div class="trendcart-copy">
+                                            <small>DISCOVER YOUR STYLE</small>
+                                            <strong>SHOP<br>YOUR WAY.</strong>
+                                            <span>EXPLORE COLLECTION</span>
+                                        </div>
+
+                                        <div class="trendcart-product">
+                                            <div class="product-shape"></div>
+                                            <span>NEW COLLECTION</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <span class="project-visual-caption">A SIMPLE SHOPPING EXPERIENCE.</span>
+
+                        </div>
+
+
+                        <div class="project-information">
+
+                            <div class="project-meta">
+                                <span class="project-category">03 — FRONTEND PROJECT</span>
+                                <span class="project-status">LIVE WEBSITE</span>
+                            </div>
+
+                            <h3>TrendCart <span>— E-commerce Website</span></h3>
+
+                            <p class="project-description">
+                                A shopping website interface developed to
+                                practise frontend web development using
+                                HTML, CSS and JavaScript.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <div class="project-actions">
+
+                                <a href="https://ksasi2004.github.io/ecommerce/"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="project-link">
+                                    View Live Website <span>↗</span>
+                                </a>
+
+                                <a href="https://github.com/Ksasi2004/ecommerce"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="project-link project-link-secondary">
+                                    Source Code <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- JOURNEY SECTION -->
+        <section class="journey section" id="journey">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-index">05 / EDUCATION & CERTIFICATIONS</span>
+
+                    <h2>
+                        The journey behind
+                        <span class="gradient-text">the developer.</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Education, professional learning and milestones.
+                    </p>
+
+                </div>
+
+
+                <div class="journey-grid">
+
+                    <div class="education-column reveal">
+
+                        <div class="column-heading">
+                            <span class="column-icon">⌂</span>
+                            <h3>Education</h3>
+                        </div>
+
+                        <div class="timeline">
+
+                            <div class="timeline-item">
+
+                                <span class="timeline-dot"></span>
+
+                                <span class="timeline-date">NOV 2022 — JUN 2026</span>
+
+                                <h4>B.E. Electrical & Electronics Engineering</h4>
+
+                                <p>University College of Engineering, Dindigul</p>
+
+                                <div class="education-score">
+                                    <span>CGPA</span>
+                                    <strong>7.9</strong>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="certification-column reveal">
+
+                        <div class="column-heading">
+                            <span class="column-icon">✧</span>
+                            <h3>Certifications</h3>
+                        </div>
+
+
+                        <div class="certificate-card">
+
+                            <div class="certificate-icon">01</div>
+
+                            <div class="certificate-content">
+
+                                <span class="certificate-type">PROFESSIONAL TRAINING</span>
+
+                                <h4>Full Stack Development Course</h4>
+
+                                <p>Besant Technologies</p>
+
+                                <span class="certificate-date">FEB 2026 — MAY 2026</span>
+
+                                <div class="certificate-skills">
+                                    HTML · CSS · JavaScript · Python · SQL · MySQL · Django · React.js
+                                </div>
+
+                            </div>
+
+                            <span class="certificate-symbol">↗</span>
+
+                        </div>
+
+
+                        <div class="certificate-card">
+
+                            <div class="certificate-icon">02</div>
+
+                            <div class="certificate-content">
+
+                                <span class="certificate-type">INDUSTRY EXPERIENCE</span>
+
+                                <h4>Full Stack Developer Internship Certificate</h4>
+
+                                <p>Dreamz Global Solutions Pvt. Ltd.</p>
+
+                                <span class="certificate-date">2026</span>
+
+                            </div>
+
+                            <span class="certificate-symbol">↗</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section" id="contact">
+
+            <div class="container">
+
+                <div class="contact-card reveal">
+
+                    <div class="contact-background-text">CONNECT</div>
+
+                    <div class="contact-content">
+
+                        <span class="section-index">06 / LET'S CONNECT</span>
+
+                        <h2>
+                            Have an idea?
+                            <span class="gradient-text">Let's make it real.</span>
+                        </h2>
+
+                        <p>
+                            I'm always interested in learning, collaborating
+                            and exploring new opportunities in software development.
+                            Feel free to reach out.
+                        </p>
+
+                        <a href="mailto:ksasi5751@gmail.com" class="button button-primary contact-button">
+                            Start a Conversation <span>↗</span>
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-information">
+
+                        <div class="contact-info-item">
+                            <span class="contact-info-label">EMAIL</span>
+                            <a href="mailto:ksasi5751@gmail.com">
+                                ksasi5751@gmail.com <span>↗</span>
+                            </a>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <span class="contact-info-label">GITHUB</span>
+                            <a href="https://github.com/Ksasi2004"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                github.com/Ksasi2004 <span>↗</span>
+                            </a>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <span class="contact-info-label">LOCATION</span>
+                            <span class="contact-location">
+                                Trichy Region, Tamil Nadu, India
+                            </span>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <span class="contact-info-label">PHONE</span>
+                            <span class="contact-location">
+                                Contact number to be added
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand-block">
+
+                    <a href="#home" class="footer-brand">
+                        SASI<span>.</span>A
+                    </a>
+
+                    <p>
+                        Building digital experiences with creativity,
+                        curiosity and code.
+                    </p>
+
+                    <span class="footer-location">
+                        BASED IN TAMIL NADU, INDIA
+                    </span>
+
+                </div>
+
+
+                <div class="footer-links-block">
+
+                    <div class="footer-column">
+
+                        <h4>EXPLORE</h4>
+
+                        <a href="#home">Home</a>
+                        <a href="#about">About Me</a>
+                        <a href="#skills">Technical Skills</a>
+                        <a href="#experience">Experience</a>
+
+                    </div>
+
+
+                    <div class="footer-column">
+
+                        <h4>MY WORK</h4>
+
+                        <a href="#projects">Projects</a>
+                        <a href="#journey">Education</a>
+                        <a href="#journey">Certifications</a>
+                        <a href="#contact">Contact</a>
+
+                    </div>
+
+
+                    <div class="footer-column">
+
+                        <h4>CONNECT</h4>
+
+                        <a href="mailto:ksasi5751@gmail.com">Email ↗</a>
+
+                        <a href="https://github.com/Ksasi2004"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+
+                        <a href="https://ksasi2004.github.io/portfolio/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Portfolio ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="year"></span> SASI.A — Designed & Developed by Sasi Kumar A.
+                </p>
+
+                <a href="#home" class="back-to-top">
+                    BACK TO TOP <span>↑</span>
+                </a>
+
+                <span class="footer-made">
+                    MADE WITH <span>♥</span> & CODE
+                </span>
+
+            </div>
+
         </div>
-      </div>
-    </section>
 
-    <!-- PROJECTS SECTION -->
-    <section class="section container" id="projects">
-      <div class="section-heading">
-        <p class="eyebrow">03 / MY WORK</p>
-        <h2>Things I've <span class="gradient-text">built.</span></h2>
-        <p class="section-intro">
-          Practical projects that helped me turn concepts into applications.
-        </p>
-      </div>
+    </footer>
 
-      <div class="projects-grid">
 
-        <article class="project-card">
-          <div class="project-number">01 / WEB DEVELOPMENT</div>
-          <h3>Trendcart — E-commerce Website</h3>
-          <p>
-            A shopping website interface designed to display products
-            and organise product-related content using HTML, CSS
-            and JavaScript fundamentals.
-          </p>
-          <div class="project-tags">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span>
-          </div>
-          <div class="project-links">
-            <a href="https://ksasi2004.github.io/ecommerce/" target="_blank">Live Website ↗</a>
-            <a href="https://github.com/Ksasi2004/ecommerce" target="_blank">Source Code ↗</a>
-          </div>
-        </article>
+    <script src="script.js"></script>
 
-        <article class="project-card">
-          <div class="project-number">02 / WEB DEVELOPMENT</div>
-          <h3>FamilyMart — Grocery Webpage</h3>
-          <p>
-            A grocery-themed webpage presenting product categories
-            and items with a clear structure and styled layout.
-          </p>
-          <div class="project-tags">
-            <span>HTML5</span><span>CSS3</span>
-          </div>
-          <div class="project-links">
-            <a href="https://ksasi2004.github.io/Familymart.html/" target="_blank">Live Website ↗</a>
-            <a href="https://github.com/Ksasi2004/Familymart.html" target="_blank">Source Code ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-number">03 / PYTHON</div>
-          <h3>Shopping Cart System</h3>
-          <p>
-            A Python console application to add, remove and display products,
-            and calculate the total bill using object-oriented programming.
-          </p>
-          <div class="project-tags">
-            <span>Python</span><span>OOP</span><span>Classes</span><span>Lists</span>
-          </div>
-          <p class="project-note">Personal learning project</p>
-        </article>
-
-        <article class="project-card project-highlight">
-          <div class="project-number">04 / PYTHON + DATABASE</div>
-          <h3>Login & Signup System with MySQL</h3>
-          <p>
-            A desktop GUI login and signup application developed using
-            Python Tkinter and connected to a MySQL database to store
-            and retrieve user account information.
-          </p>
-          <div class="project-tags">
-            <span>Python</span>
-            <span>Tkinter GUI</span>
-            <span>MySQL</span>
-            <span>Database Connection</span>
-            <span>Login & Signup</span>
-          </div>
-          <p class="project-note">
-            Personal learning project · GUI and database integration
-          </p>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- JOURNEY SECTION -->
-    <section class="section section-alt" id="journey">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">04 / MY JOURNEY</p>
-          <h2>Learning with <span class="gradient-text">purpose.</span></h2>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-item">
-            <p class="timeline-date">2022 — 2026</p>
-            <h3>B.E. Electrical and Electronics Engineering</h3>
-            <p>University College of Engineering, Dindigul</p>
-          </div>
-
-          <div class="timeline-item">
-            <p class="timeline-date">2026 — PRESENT</p>
-            <h3>Full Stack Development Training</h3>
-            <p>Besant Technology · Chennai</p>
-            <p>
-              Frontend foundation completed; continuing practice in HTML,
-              CSS, JavaScript and SQL. Learning Python and progressing
-              with React and Django.
-            </p>
-          </div>
-
-          <div class="timeline-item">
-            <p class="timeline-date">NEXT MILESTONE</p>
-            <h3>Junior Developer / Intern</h3>
-            <p>
-              Ready to contribute, learn from a team and grow through
-              real-world development work.
-            </p>
-          </div>
-        </div>
-
-        <div class="certificate-card">
-          <p class="eyebrow">CERTIFICATIONS</p>
-          <h3>Full Stack Development Training</h3>
-          <p>
-            Training is currently in progress. Course and module
-            completion certificates will be added once officially issued.
-          </p>
-          <span class="certificate-status">IN PROGRESS</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section class="section container" id="contact">
-      <div class="contact-panel">
-        <div>
-          <p class="eyebrow">05 / LET'S CONNECT</p>
-          <h2>Have an opportunity?<br>
-            <span class="gradient-text">Let's build something.</span>
-          </h2>
-          <p>
-            I'm looking for junior developer opportunities and internships
-            where I can contribute, learn from experienced developers
-            and grow through real projects.
-          </p>
-
-          <a class="button button-primary" href="mailto:ksasi5751@gmail.com">
-            Send Me an Email ↗
-          </a>
-        </div>
-
-        <div class="contact-details">
-          <p>EMAIL</p>
-          <a href="mailto:ksasi5751@gmail.com">ksasi5751@gmail.com</a>
-
-          <p>GITHUB</p>
-          <a href="https://github.com/Ksasi2004" target="_blank">
-            github.com/Ksasi2004 ↗
-          </a>
-
-          <p>LOCATION</p>
-          <span>Trichy region, Tamil Nadu, India</span>
-
-          <p>OPPORTUNITIES</p>
-          <span>Internships · Full-time fresher roles</span>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <a class="brand" href="#top">SASI<span>.</span></a>
-    <p>Designed & built by Sasi Kumar A.</p>
-    <p>© <span id="year"></span> All rights reserved.</p>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
-
